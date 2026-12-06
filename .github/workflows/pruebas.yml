@@ -1,0 +1,26 @@
+name: Pruebas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Firmware (lógica en la PC)
+        run: sh firmware/test/host/correr.sh
+      - name: Paridad Python = C
+        working-directory: calibracion
+        run: python3 pruebas/probar_c.py
+      - name: Paridad Python = JS
+        working-directory: calibracion
+        run: node pruebas/probar_js.mjs
