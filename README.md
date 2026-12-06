@@ -1,5 +1,7 @@
 # UpSense
 
+[Read in English](README.en.md)
+
 **Precisión de 600 dólares, por 65.** Un sensor barato que piensa como uno caro: le dice a la maestra cuándo abrir o cerrar la ventana del aula.
 
 Un monitor de aire de unos US$ 65 que mide el CO₂, las partículas y la humedad del aula, y lo traduce en una sola instrucción: *abran la ventana*, *ábranla un poco*, *ciérrenla* o *abran cinco minutos y cierren*. La respuesta se ve en una tira de luces desde el fondo del salón y en una página web.
@@ -117,6 +119,10 @@ Prototipo hecho para el Hackathon Open2 (track DeepTech «Del paper al producto�
 - El modelo de corrección está entrenado con datos sintéticos.
 
 Primer usuario: una maestra de 3.º a 6.º primaria en un colegio pequeño junto a una vía transitada de la Ciudad de Guatemala.
+
+## Contribuir
+
+Se aceptan contribuciones en español o inglés. Empieza por [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licencia
 
